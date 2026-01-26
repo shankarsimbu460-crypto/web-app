@@ -5,8 +5,7 @@ pipeline {
 
         stage('Checkout Code') {
             steps {
-                git branch: 'main',
-                url: ''https://github.com/shankarsimbu460-crypto/my-java-webapp1.git'
+                echo "Code already checked out from GitHub"
             }
         }
 
@@ -26,4 +25,3 @@ pipeline {
         }
     }
 }
-![Uploading image.png…]()
